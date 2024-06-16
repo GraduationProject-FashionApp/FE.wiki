@@ -1,7 +1,7 @@
 # App Flow
 
 ## 홈 화면
-![image](https://github.com/GraduationProject-FashionApp/FE/assets/99808693/c875b9b8-c7d6-410e-9d72-d2fbaf0d204a)
+![image](https://github.com/GraduationProject-FashionApp/FE/assets/99808693/3842fee1-a312-4294-98e3-15787531b058)
 - 검색하고 싶은 이미지를 찾을 수 있는 홈 화면
 - 카메라와 갤러리에 접근하여 이미지를 가져올 수 있다.
 
