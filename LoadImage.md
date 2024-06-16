@@ -14,6 +14,7 @@ implementation 'com.github.bumptech.glide:glide:4.11.0'
 ```
 
 ## Load Images
+Load image to an ImageView
 ```
 Glide.with(this@SearchProductDetailActivity)
     .load(image).into(activityProductDetailProductImgIv)
